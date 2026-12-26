@@ -1,4 +1,4 @@
-# video2subs
+# Subtitle Art
 
 Turn any video into a coloured text-art animation made of subtitles. Each frame
 becomes a grid of `❚` characters that plays in your video player.
@@ -82,6 +82,3 @@ ffmpeg -f lavfi -i color=black:s=1280x720:d=10 -vf ass=input.ass art.mp4
 - Large `--cols` or `--fps` values make big files that some players struggle with.
 - For a clearer silhouette, raise `--threshold` or use a video with a plain background.
 
-## License
-
-[MIT](LICENSE)
