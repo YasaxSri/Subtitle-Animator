@@ -1,4 +1,4 @@
-# Subtitle Art
+# Subtitle Animator
 
 Turn any video into a coloured text-art animation made of subtitles. Each frame
 becomes a grid of `❚` characters that plays in your video player.
@@ -17,7 +17,7 @@ becomes a grid of `❚` characters that plays in your video player.
 Requires Python 3.8 or newer.
 
 ```bash
-git clone https://github.com/YasaxSri/Subtitle-Art.git
+git clone https://github.com/YasaxSri/Subtitle-Animator.git
 cd video2subs
 pip install -r requirements.txt
 ```
