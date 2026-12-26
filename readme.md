@@ -18,7 +18,7 @@ Requires Python 3.8 or newer.
 
 ```bash
 git clone https://github.com/YasaxSri/Subtitle-Animator.git
-cd video2subs
+cd Subtitle-Animator
 pip install -r requirements.txt
 ```
 
@@ -81,4 +81,3 @@ ffmpeg -f lavfi -i color=black:s=1280x720:d=10 -vf ass=input.ass art.mp4
   not fill the frame exactly.
 - Large `--cols` or `--fps` values make big files that some players struggle with.
 - For a clearer silhouette, raise `--threshold` or use a video with a plain background.
-
