@@ -17,7 +17,7 @@ becomes a grid of `❚` characters that plays in your video player.
 Requires Python 3.8 or newer.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/video2subs.git
+git clone https://github.com/YasaxSri/Subtitle-Art.git
 cd video2subs
 pip install -r requirements.txt
 ```
