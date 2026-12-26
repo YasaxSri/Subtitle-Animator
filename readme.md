@@ -1,11 +1,9 @@
 # Subtitle Animator
-![Dancing kitten drawn with coloured ❚ characters](assets/demo.gif)
-
 Turn any video into a coloured text-art animation made of subtitles. Each frame
 becomes a grid of `❚` characters that plays in your video player.
 
-![Source frame on the left, subtitle rendering on the right](assets/demoxd.png)
-
+![Source frame on the left, subtitle rendering on the right](assets/demo.png)
+![Dancing kitten drawn with coloured ❚ characters](assets/demoxd.gif)
 ## Features
 
 - Coloured output in **ASS** (recommended) or **SRT**
