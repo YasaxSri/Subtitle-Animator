@@ -4,6 +4,7 @@ becomes a grid of `❚` characters that plays in your video player.
 
 ![Source frame on the left, subtitle rendering on the right](assets/demo.png)
 ![Dancing kitten drawn with coloured ❚ characters](assets/demoxd.gif)
+
 ## Features
 
 - Coloured output in **ASS** (recommended) or **SRT**
